@@ -1,0 +1,6 @@
+{
+  "name": "ZEUS",
+  "description": "Olympian-themed multi-provider Debrid manager for Android with Jetpack Compose, WorkManager downloads, and Media3 streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

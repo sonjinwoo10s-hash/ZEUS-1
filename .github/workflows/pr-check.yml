@@ -1,0 +1,51 @@
+name: PR Check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  label:
+    name: Auto-Label PR
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@v5
+        with:
+          configuration-path: .github/labeler.yml
+
+  size-and-version-check:
+    name: Check PR Size & Version Bump
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR with base
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify PR size & appVersionCode bump on code changes
+        run: |
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+          FILE_COUNT=$(echo "$CHANGED_FILES" | grep -c . || true)
+          echo "Changed files ($FILE_COUNT):"
+          echo "$CHANGED_FILES"
+
+          if [ "$FILE_COUNT" -gt 100 ]; then
+            echo "::warning::Large PR ($FILE_COUNT files). Consider splitting into smaller milestones."
+          fi
+
+          CODE_CHANGED=$(echo "$CHANGED_FILES" | grep -E '^(app|core|feature|build-logic)/' || true)
+          if [ -n "$CODE_CHANGED" ]; then
+            BASE_CODE=$(git show "$BASE_SHA:gradle/libs.versions.toml" | grep -E '^appVersionCode\s*=' | sed -E 's/.*"([^"]+)".*/\1/')
+            HEAD_CODE=$(grep -E '^appVersionCode\s*=' gradle/libs.versions.toml | sed -E 's/.*"([^"]+)".*/\1/')
+            echo "Base appVersionCode=$BASE_CODE, Head appVersionCode=$HEAD_CODE"
+            if [ "$HEAD_CODE" -le "$BASE_CODE" ]; then
+              echo "::error::Code files changed without bumping appVersionCode in gradle/libs.versions.toml!"
+              exit 1
+            fi
+          fi

@@ -1,0 +1,26 @@
+android-ui:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "core/ui/**"
+          - "feature/**"
+          - "app/**"
+networking:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "core/network/**"
+          - "core/domain/**"
+data-layer:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "core/data/**"
+ci-cd:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+          - "build-logic/**"
+          - "tools/**"
+          - "gradle/**"
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "*.md"

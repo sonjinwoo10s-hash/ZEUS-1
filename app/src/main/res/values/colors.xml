@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zeus_obsidian">#FF0A0E1A</color>
+    <color name="zeus_obsidian_elevated">#FF121829</color>
+    <color name="zeus_marble">#FFF4F1EA</color>
+    <color name="zeus_gold_primary">#FFD4AF37</color>
+    <color name="zeus_gold_bright">#FFF5D77A</color>
+    <color name="zeus_lightning_cyan">#FF6FE3FF</color>
+    <color name="zeus_crimson">#FFB3122E</color>
+</resources>

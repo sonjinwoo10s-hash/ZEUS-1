@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">زيوس</string>
+    <string name="cd_zeus_brand_emblem">شعار زيوس الأولمبي</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الأولمب</string>
+    <string name="nav_transfers">التنزيلات</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_accounts">الحسابات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common Actions & States -->
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_get_started">دخول الأولمب</string>
+    <string name="error_title">عاصفة الأولمب</string>
+    <string name="loading_default">جارٍ الاستدعاء من جبل الأولمب…</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title_1">تحكّم بكل مزوّدات ديبريد</string>
+    <string name="onboard_body_1">اجمع TorBox وReal-Debrid وAllDebrid وPremiumize وDebrid-Link وOffcloud في خزنة واحدة فاخرة.</string>
+    <string name="onboard_title_2">تنزيلات بسرعة البرق</string>
+    <string name="onboard_body_2">تنزيل متوازي متعدد المقاطع عبر HTTP/2 مع مؤشرات السرعة الحية والاستئناف التلقائي.</string>
+    <string name="onboard_title_3">شاهد وتابع المسلسلات</string>
+    <string name="onboard_body_3">مشغّل Media3 متقدم مع تتبع الحلقات وتكملة المشاهدة وجدول البث التلقائي.</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">مركز قيادة ديبريد السيادي</string>
+    <string name="home_active_account">الحساب النشط حالياً</string>
+    <string name="home_no_account_title">لا يوجد حساب نشط</string>
+    <string name="home_no_account_desc">أضف مفتاح مزوّد ديبريد أو فعّل وضع التجربة الأولمبي للبدء فوراً.</string>
+    <string name="home_add_link">إضافة رابط أو ماجنت</string>
+    <string name="home_sync_now">مزامنة الخزنة</string>
+    <string name="home_search_hint">ابحث في التورنت والملفات المحفوظة…</string>
+    <string name="home_recent_vault">أحدث ملفات الخزنة</string>
+    <string name="home_active_transfers">التنزيلات الجارية</string>
+    <string name="home_continue_watching">متابعة المشاهدة</string>
+    <string name="home_new_episodes_today">حلقات جديدة اليوم</string>
+    <string name="home_empty_title">الخزنة بانتظارك</string>
+    <string name="home_empty_desc">أضف رابط ماجنت أو رابط تحميل مباشر أو ملف .torrent لبدء البث والتنزيل.</string>
+
+    <!-- Add Link -->
+    <string name="add_link_title">إرسال إلى زيوس</string>
+    <string name="add_link_input_label">رابط ماجنت أو رابط HTTP(S)</string>
+    <string name="add_link_pick_torrent">اختيار ملف .torrent</string>
+    <string name="add_link_auto_download">تنزيل تلقائي عند الجاهزية</string>
+    <string name="add_link_submit">إرسال للمزوّد</string>
+    <string name="add_link_unrestrict">فك القيد والتنزيل</string>
+
+    <!-- Accounts -->
+    <string name="accounts_title">مركز الحسابات</string>
+    <string name="accounts_subtitle">تخزين مشفر للمفاتيح عبر Android Keystore</string>
+    <string name="accounts_add_button">ربط مزوّد</string>
+    <string name="accounts_sandbox_button">تفعيل وضع التجربة</string>
+    <string name="accounts_active_badge">نشط</string>
+    <string name="accounts_premium">بريميوم</string>
+    <string name="accounts_free">قياسي</string>
+    <string name="accounts_api_key_hint">ألصق مفتاح API الخاص بالمزوّد</string>
+    <string name="accounts_label_hint">اسم مخصص للحساب (اختياري)</string>
+    <string name="accounts_empty_title">اربط حساباتك</string>
+    <string name="accounts_empty_desc">أضف حساباً أو أكثر من مزوّدات ديبريد، أو فعّل وضع التجربة لاستكشاف التطبيق فوراً.</string>
+
+    <!-- Transfers -->
+    <string name="transfers_title">التنزيلات البرقية</string>
+    <string name="transfers_clear_completed">مسح المكتمل</string>
+    <string name="transfers_empty_title">سماء صافية</string>
+    <string name="transfers_empty_desc">لا توجد تنزيلات نشطة حالياً. افتح أي ملف من المكتبة لبدء التنزيل.</string>
+    <string name="transfers_live_speed">السرعة المباشرة</string>
+    <string name="transfers_session_total">إجمالي الجلسة</string>
+    <string name="transfers_auto_badge">تلقائي</string>
+    <string name="transfers_network_paused">متوقف مؤقتاً — بانتظار عودة الشبكة</string>
+    <string name="transfers_data_saver">متوقف مؤقتاً — موفر البيانات نشط</string>
+
+    <!-- Library & Details -->
+    <string name="library_title">مكتبة الأولمب</string>
+    <string name="library_filter_all">الكل</string>
+    <string name="library_empty_title">لا توجد نتائج مطابقة</string>
+    <string name="library_empty_desc">جرّب تعديل كلمات البحث أو مزامنة الحساب النشط.</string>
+    <string name="details_title">تفاصيل الأرشيف</string>
+    <string name="details_stream">تشغيل في المشغّل</string>
+    <string name="details_download">تنزيل</string>
+    <string name="details_copy_link">نسخ الرابط المباشر</string>
+    <string name="details_files_header">الملفات المتضمنة</string>
+
+    <!-- Series & Calendar -->
+    <string name="series_title">مسلسلات الأولمب</string>
+    <string name="series_search_hint">ابحث في المسلسلات…</string>
+    <string name="series_add_button">إضافة مسلسل</string>
+    <string name="series_calendar_title">تقويم الحلقات</string>
+    <string name="series_empty_title">لا توجد مسلسلات مضافة</string>
+    <string name="series_empty_desc">أضف ملفات الحلقات من جهازك أو مكتبة ديبريد لمطابقتها تلقائياً مع TMDB.</string>
+    <string name="series_continue_btn">متابعة المشاهدة</string>
+    <string name="series_play_random">تشغيل حلقة عشوائية</string>
+    <string name="series_fix_match">تعديل المطابقة</string>
+    <string name="series_rss_rules">قواعد RSS التلقائية</string>
+
+    <!-- Player -->
+    <string name="player_subtitles">الترجمة</string>
+    <string name="player_audio">الصوت</string>
+    <string name="player_speed">السرعة</string>
+    <string name="player_pip">صورة داخل صورة</string>
+    <string name="player_sleep_timer">مؤقت النوم</string>
+    <string name="player_next_episode">الحلقة التالية</string>
+    <string name="player_prev_episode">الحلقة السابقة</string>
+    <string name="player_external">تشغيل بمشغّل خارجي</string>
+    <string name="player_loading">جارٍ تجهيز البث عبر Media3…</string>
+
+    <!-- Settings, Automation & Diagnostics -->
+    <string name="settings_title">إعدادات المعبد</string>
+    <string name="settings_section_downloads">محرك التنزيل فائق السرعة</string>
+    <string name="settings_section_automation">أتمتة RSS و TMDB</string>
+    <string name="settings_section_player">إعدادات المشغّل</string>
+    <string name="settings_section_library">صيانة المكتبة</string>
+    <string name="settings_wifi_only">التنزيل عبر الواي فاي فقط</string>
+    <string name="settings_battery_not_low">اشتراط عدم انخفاض البطارية</string>
+    <string name="settings_auto_download">تنزيل تلقائي عند التخزين المؤقت</string>
+    <string name="settings_notifications">إشعارات الاكتمال والأخطاء</string>
+    <string name="settings_resume_playback">تذكر موضع المشاهدة</string>
+    <string name="settings_autoplay_next">تشغيل الحلقة التالية تلقائياً</string>
+    <string name="settings_concurrency">الملفات المتزامنة (1–5)</string>
+    <string name="settings_connections_per_file">الاتصالات لكل ملف (1–8)</string>
+    <string name="settings_language">اللغة / Language</string>
+    <string name="settings_export_json">تصدير الإعدادات (JSON)</string>
+    <string name="settings_import_json">استيراد الإعدادات (JSON)</string>
+    <string name="settings_diagnostics">التشخيص • سجل التنزيلات</string>
+    <string name="settings_find_duplicates">اكتشاف النسخ المكررة</string>
+    <string name="settings_bulk_recheck">إعادة فحص التورنتات غير المتاحة</string>
+    <string name="settings_about">حول زيوس</string>
+    <string name="about_title">حول زيوس</string>
+    <string name="about_tagline">مدير ديبريد الأولمبي المتكامل</string>
+    <string name="about_license">رخصة Apache 2.0 • كوتلن و Jetpack Compose أصلي</string>
+</resources>

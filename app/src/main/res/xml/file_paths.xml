@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="zeus_internal" path="." />
+    <cache-path name="zeus_cache" path="." />
+    <external-files-path name="zeus_external" path="." />
+</paths>

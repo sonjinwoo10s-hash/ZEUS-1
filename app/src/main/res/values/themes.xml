@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zeus" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/zeus_gold_primary</item>
+        <item name="colorPrimaryDark">@color/zeus_obsidian</item>
+        <item name="colorAccent">@color/zeus_gold_bright</item>
+        <item name="android:windowBackground">@color/zeus_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Zeus.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/zeus_obsidian</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/zeus_brand_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Zeus</item>
+    </style>
+</resources>

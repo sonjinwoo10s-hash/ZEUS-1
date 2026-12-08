@@ -1,0 +1,33 @@
+# Gradle & Build
+.gradle/
+build/
+*/build/
+*/*/build/
+.kotlin/
+
+# Local & Secrets
+local.properties
+.env
+keystore.properties
+*.jks
+*.keystore
+!debug.keystore.base64
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Profiling & Native
+/captures
+captures/
+.cxx/
+.externalNativeBuild/
+*.hprof
+
+# APK outputs (except release/)
+*.apk
+!release/*.apk
+*.ap_
+*.aab
+!release/*.aab

@@ -1,0 +1,18 @@
+name: Feature Request
+description: Propose a new capability or Olympian polish for ZEUS
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: What would you like ZEUS to support?
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is this valuable?
+    validations:
+      required: false
