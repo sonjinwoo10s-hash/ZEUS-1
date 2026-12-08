@@ -31,7 +31,7 @@ hiltWork = "1.2.0"
 
 # Persistence & Serialization
 room = "2.7.0"
-datastore = "1.1.7"
+datastore = "1.3.0"
 kotlinxSerialization = "1.8.0"
 kotlinxCoroutines = "1.10.2"
 
