@@ -5,7 +5,7 @@ appVersionName = "1.0.0"
 
 # Toolchain & SDK
 agp = "9.1.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 googleDevtoolsKsp = "2.3.14"
 compileSdk = "36"
 targetSdk = "35"
