@@ -52,7 +52,7 @@ uiautomator = "2.3.0"
 ktlintPlugin = "14.2.0"
 detektPlugin = "2.0.0-alpha.7"
 secretsGradlePlugin = "2.0.1"
-googleServices = "4.5.0"
+googleServices = "4.6.0"
 firebaseBom = "35.1.0"
 
 # Testing
