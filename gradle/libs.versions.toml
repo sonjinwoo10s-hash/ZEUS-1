@@ -4,7 +4,7 @@ appVersionCode = "1"
 appVersionName = "1.0.0"
 
 # Toolchain & SDK
-agp = "9.1.1"
+agp = "9.5.3"
 kotlin = "2.4.21"
 googleDevtoolsKsp = "2.3.14"
 compileSdk = "36"
