@@ -11,6 +11,7 @@ local.properties
 keystore.properties
 *.jks
 *.keystore
+release.keystore
 !debug.keystore.base64
 
 # IDE

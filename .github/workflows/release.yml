@@ -58,31 +58,30 @@ jobs:
         if: steps.tag_check.outputs.exists == 'false'
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Configure release signing keystore
+      - name: Decode Keystore
         if: steps.tag_check.outputs.exists == 'false'
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
-            echo "$KEYSTORE_BASE64" | base64 -d > zeus-release.jks
-            cat <<EOF > keystore.properties
-          storeFile=zeus-release.jks
-          storePassword=${KEYSTORE_PASSWORD}
-          keyAlias=${KEY_ALIAS}
-          keyPassword=${KEY_PASSWORD}
-          EOF
-          else
-            echo "WARNING: KEYSTORE_BASE64 secret not set; falling back to debug signing."
+            mkdir -p "${{ github.workspace }}/app"
+            echo "$KEYSTORE_BASE64" | base64 -d > "${{ github.workspace }}/app/release.keystore"
+          elif [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore
           fi
 
       - name: Build Signed Release APK & AAB
         if: steps.tag_check.outputs.exists == 'false'
+        env:
+          KEYSTORE_FILE: ${{ github.workspace }}/app/release.keystore
+          KEYSTORE_PATH: ${{ github.workspace }}/app/release.keystore
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleRelease :app:bundleRelease --stacktrace
+          ./gradlew clean assembleRelease bundleRelease --no-daemon
 
       - name: Create and push annotated git tag
         if: steps.tag_check.outputs.exists == 'false'
