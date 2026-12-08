@@ -26,8 +26,10 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Ensure required Android SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Cache Gradle packages & wrapper
         uses: gradle/actions/setup-gradle@v4
@@ -36,10 +38,10 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run ktlint, detekt, and unit tests
-        run: ./gradlew ktlintCheck detekt testDebugUnitTest --stacktrace
+        run: ./gradlew ktlintCheck detekt testDebugUnitTest --no-daemon --stacktrace
 
       - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug --stacktrace
+        run: ./gradlew :app:assembleDebug --no-daemon --stacktrace
 
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4

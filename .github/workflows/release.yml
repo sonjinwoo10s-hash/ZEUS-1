@@ -48,9 +48,11 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Android SDK
+      - name: Ensure required Android SDK packages
         if: steps.tag_check.outputs.exists == 'false'
-        uses: android-actions/setup-android@v3
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Setup Gradle
         if: steps.tag_check.outputs.exists == 'false'
